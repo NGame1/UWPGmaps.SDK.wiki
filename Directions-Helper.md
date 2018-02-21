@@ -39,11 +39,11 @@ How to use :
 
 `GetDistance(GetDirectionsResult.routes[0]);`
 
-`# GetTotalEstimatedTime()`
+# `GetTotalEstimatedTime()`
 This will return you the estimated time to get from your origin to the destination point (+WayPoints if any) in minutes.
 How to use : 
 
 `GetTotalEstimatedTime(GetDirectionsResult.routes[0]);`
 
-`# DecodePolylinePoints()`
+# `DecodePolylinePoints()`
 No need to use this method. It automatically fired on GetDirectionAsRoute()
