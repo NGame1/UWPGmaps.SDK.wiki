@@ -6,13 +6,13 @@ After getting session token then you can use this code to get a URI for Tile dat
 
 After getting URI use this code to use Google Maps Tiles on map control 
 
-`Map.Style = MapStyle.None;`
-`Map.TileSources.Clear();`
-`Map.TileSources.Add(new MapTileSource(new HttpMapTileDataSource(uri)));`
+`Map.Style = MapStyle.None;
+Map.TileSources.Clear();
+Map.TileSources.Add(new MapTileSource(new HttpMapTileDataSource(uri)));`
 
 `# NOTE : `
 if you want to use Google maps in your app but you have no Premium API Key or even you don't have a standard API key use this code : 
 
-`Map.Style = MapStyle.None;`
-`Map.TileSources.Clear();`
-`Map.TileSources.Add(new MapTileSource(new HttpMapTileDataSource("http://mt1.google.com/vt/lyrs=r&hl=x-local&z={zoomlevel}&x={x}&y={y}")));`
+`Map.Style = MapStyle.None;
+Map.TileSources.Clear();
+Map.TileSources.Add(new MapTileSource(new HttpMapTileDataSource("http://mt1.google.com/vt/lyrs=r&hl=x-local&z={zoomlevel}&x={x}&y={y}")));`
